@@ -31753,5 +31753,57 @@
     "area": "mecanica",
     "salario": "A combinar",
     "escala": "CLT"
+  },
+  {
+    "titulo": "Soldador / Maçariqueiro",
+    "empresa": "PH Intralogística",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2845249/soldador-macariqueiro",
+    "fonte": "vagas.com.br",
+    "data": "02/12/2026",
+    "area": "mecanica",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Técnicode Segurançado Trabalho Jr",
+    "empresa": "Fundação São Francisco Xavier",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2844046/tecnico-de-seguranca-do-trabalho-jr",
+    "fonte": "vagas.com.br",
+    "data": "02/12/2026",
+    "area": "mecanica",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Inspetor de Qualidade Jr",
+    "empresa": "SOIN CORP",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2845393/inspetor-de-qualidade-jr",
+    "fonte": "vagas.com.br",
+    "data": "02/12/2026",
+    "area": "qualidade",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Eletromecânico",
+    "empresa": "Grupo Bimbo",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2845406/eletromecanico",
+    "fonte": "vagas.com.br",
+    "data": "02/12/2026",
+    "area": "eletrica",
+    "salario": "A combinar",
+    "escala": "CLT"
   }
 ]
