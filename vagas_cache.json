@@ -32494,5 +32494,31 @@
     "area": "mecanica",
     "salario": "A combinar",
     "escala": "CLT"
+  },
+  {
+    "titulo": "Instrumentista Eletricista de Manutenção",
+    "empresa": "Gi Group",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2845964/instrumentista-eletricista-de-manutencao",
+    "fonte": "vagas.com.br",
+    "data": "05/12/2026",
+    "area": "eletrica",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Mecânico Especializado",
+    "empresa": "Gi Group",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2845963/mecanico-especializado",
+    "fonte": "vagas.com.br",
+    "data": "05/12/2026",
+    "area": "mecanica",
+    "salario": "A combinar",
+    "escala": "CLT"
   }
 ]
