@@ -32754,5 +32754,44 @@
     "area": "mecanica",
     "salario": "A combinar",
     "escala": "CLT"
+  },
+  {
+    "titulo": "Operador de Caldeira",
+    "empresa": "Dori Ferrara",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2846192/operador-de-caldeira",
+    "fonte": "vagas.com.br",
+    "data": "07/12/2026",
+    "area": "mecanica",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Analista da Qualidade Pleno",
+    "empresa": "LEGRAND BRASIL LTDA",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2844813/analista-da-qualidade-pleno",
+    "fonte": "vagas.com.br",
+    "data": "07/12/2026",
+    "area": "qualidade",
+    "salario": "A combinar",
+    "escala": "CLT"
+  },
+  {
+    "titulo": "Técnico Spcs Pleno",
+    "empresa": "State Grid Brazil Holding",
+    "local": "Nao informado",
+    "cidade": "",
+    "estado": "",
+    "url": "https://www.vagas.com.br/vagas/v2846098/tecnico-spcs-pleno",
+    "fonte": "vagas.com.br",
+    "data": "07/12/2026",
+    "area": "mecanica",
+    "salario": "A combinar",
+    "escala": "CLT"
   }
 ]
